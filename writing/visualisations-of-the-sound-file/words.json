@@ -28,13 +28,21 @@
   {
    "t": "img",
    "a": "2f7ea3358768631be6e888d0b3376031"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "but anyway, "
+    }
+   ]
   }
  ],
  "c": "cloth",
  "made": 1798238913740,
- "edited": 1798239143044,
+ "edited": 1798239157616,
  "pin": false,
- "rev": "my3l5mysfuuq",
+ "rev": "my3l5y7ketmq",
  "files": {
   "76091e521cede33057911598882b9c87": "its-a-wonderful-life-the-christmas-movie.m4a",
   "2f7ea3358768631be6e888d0b3376031": "picture.png"
