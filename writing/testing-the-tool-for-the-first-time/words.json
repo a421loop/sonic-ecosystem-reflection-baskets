@@ -6,7 +6,28 @@
    "t": "p",
    "r": [
     {
-     "s": "i am watching the oddessey "
+     "s": "metadata",
+     "i": 1
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "consuming: ",
+     "i": 1
+    },
+    {
+     "s": "i am watching The Odysseyy. The sound design of it is crazy, i want to make movies like that. I am scared"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "task ongoing: eggs are boiling.  "
     }
    ]
   },
@@ -42,37 +63,15 @@
    ]
   },
   {
-   "t": "p",
-   "r": [
-    {
-     "s": "metadata",
-     "i": 1
-    }
-   ]
-  },
-  {
-   "t": "p",
-   "r": [
-    {
-     "s": "consuming:",
-     "i": 1
-    }
-   ]
-  },
-  {
    "t": "ul",
-   "r": [
-    {
-     "s": "i am watching The Odysseyy. The sound design of it is crazy, i want to make movies like that. I am scared"
-    }
-   ]
+   "r": []
   }
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798172488058,
+ "edited": 1798172557992,
  "pin": false,
- "rev": "my2hgznev0rs",
+ "rev": "my2hihm0u549",
  "files": {
   "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a"
  }
