@@ -70,14 +70,30 @@
      "s": "Do i wanna annoate on top of images? yes? but lets wait a couple days before we add things"
     }
    ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "snd",
+   "a": "bfd2fd282345bbb49b290b4892258de6",
+   "d": 6.3,
+   "n": "",
+   "w": "0005555686523411253422552210321222100000269232221121111101111144"
   }
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798183800243,
+ "edited": 1798183811130,
  "pin": false,
- "rev": "my2o7g6raipm",
+ "rev": "my2o7ol6gjgc",
  "files": {
-  "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a"
+  "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a",
+  "bfd2fd282345bbb49b290b4892258de6": "sound-2.m4a"
  }
 }
