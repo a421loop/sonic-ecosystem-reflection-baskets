@@ -4,7 +4,27 @@
  "body": [
   {
    "t": "p",
-   "r": []
+   "r": [
+    {
+     "s": "metadata: "
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "consumption: "
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "context: I am standing with my laptop"
+    }
+   ]
   },
   {
    "t": "p",
@@ -51,6 +71,14 @@
    "r": [
     {
      "s": "created this new thing for myself - it is a writing tool"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "I feel a sense of agency about this - I am changing it as we speak - I am standing"
     }
    ]
   },
@@ -109,7 +137,7 @@
  ],
  "c": "dream",
  "made": 1798231786560,
- "edited": 1798233166370,
+ "edited": 1798233380752,
  "pin": false,
- "rev": "my3hljc2zvf2"
+ "rev": "my3hq4r4s9l6"
 }
