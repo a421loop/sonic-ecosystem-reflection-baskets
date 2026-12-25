@@ -24,14 +24,19 @@
      "s": "I'm trying to find if the dictation works and I think it does um yay that that's really the good news u"
     }
    ]
+  },
+  {
+   "t": "img",
+   "a": "c794b4af8a5f9f63567feb23b86c9965"
   }
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798172045162,
+ "edited": 1798172064852,
  "pin": false,
- "rev": "my2h7hwqg2l6",
+ "rev": "my2h7x3ozdtu",
  "files": {
-  "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a"
+  "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a",
+  "c794b4af8a5f9f63567feb23b86c9965": "picture.jpg"
  }
 }
