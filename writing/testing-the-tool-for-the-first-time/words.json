@@ -55,10 +55,10 @@
    ]
   },
   {
-   "t": "h",
+   "t": "ul",
    "r": [
     {
-     "s": "- Do i wanna annoate on top of images? yes? but lets wait a couple days before we add things"
+     "s": "Do i wanna annoate on top of images? yes? but lets wait a couple days before we add things"
     }
    ]
   },
@@ -69,9 +69,9 @@
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798172557992,
+ "edited": 1798172571548,
  "pin": false,
- "rev": "my2hihm0u549",
+ "rev": "my2his2k9xvf",
  "files": {
   "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a"
  }
