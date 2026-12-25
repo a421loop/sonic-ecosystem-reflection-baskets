@@ -12,7 +12,10 @@ const WEB = (() => {
   /* ---------- the website ---------- */
   const set = window.SITE || {}, host = location.hostname, path = location.pathname.split('/').filter(Boolean)[0] || '', pages = /\.github\.io$/.test(host);
   const owner = set.owner || (pages ? host.split('.')[0] : ''), repo = set.repo || (pages ? (path && !/\.html$/.test(path) ? path : host) : ''), branch = set.branch || 'main';
-  let key = ''; try { key = localStorage.getItem('wb_key') || ''; } catch (e) {}
+  // each website keeps its key and its writing in its own place. the first version kept one key for all of them: that one is used here only if it can save here
+  const own = 'wb/' + owner + '/' + repo + '/', box = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
+  let key = box.get(own + 'key'), old = false; if (key === null) { key = box.get('wb_key') || ''; old = !!key; }
+  const tryKey = async k => { const r = await api('', 'GET', null, k); if (r.permissions && !r.permissions.push) throw { status: 403 }; await api('/git/blobs', 'POST', { content: 'x', encoding: 'utf-8' }, k); };   // GitHub lets a key that can only read get as far as the first line, so try it: a loose file that nobody sees
   const okId = a => /^[\w-]{8,80}$/.test(a), SND = { 'audio/mpeg': 'mp3', 'audio/mp4': 'm4a', 'audio/wav': 'wav', 'audio/ogg': 'ogg', 'audio/webm': 'webm', 'audio/aac': 'aac', 'audio/flac': 'flac' }, PIC = { 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif', 'image/jpeg': 'jpg' };
   const okPiece = f => /^[\p{L}\p{N}-]{1,90}(\/words)?\.json$/u.test(f) && f !== 'list.json', okFile = f => /^[\p{L}\p{N}-]{1,90}\.(png|jpg|webp|gif|mp3|m4a|wav|ogg|webm|aac|flac)$/u.test(f);
   let files = {};   // sound or picture id: { path, sha }, its file on the website
@@ -50,12 +53,13 @@ const WEB = (() => {
         for (const [path, x] of next) if (x.sha) s.shas.set(path, x.sha); learn(all, s.shas); return; }
       catch (e) { if ((e.status !== 409 && e.status !== 422) || k > 2) throw e; await new Promise(r => setTimeout(r, 600)); } } }
   let line = Promise.resolve(); const inTurn = fn => { const r = line.then(fn); line = r.catch(() => {}); return r; };
-  const site = { reading: !key, link: id => location.origin + location.pathname + '#' + id,
-    load: async () => { if (key) { const s = await look(); learn(s.all, s.shas); return { pieces: pieces(s.all) }; }
+  const site = { reading: !key, own, link: id => location.origin + location.pathname + '#' + id,
+    load: async () => { if (key && old) { try { await tryKey(key); box.set(own + 'key', key); old = false; } catch (e) { if (![401, 403, 404].includes(e.status)) throw e; box.set(own + 'key', ''); location.reload(); return new Promise(() => {}); } }
+      if (key) { const s = await look(); learn(s.all, s.shas); return { pieces: pieces(s.all) }; }
       const get = async f => { const r = await fetch('writing/' + f.split('/').map(encodeURIComponent).join('/'), { cache: 'no-store' }).catch(() => { throw { status: 0 }; }); if (r.status === 404) return null; if (!r.ok) throw { status: 0 }; return r.json(); };
       const l = await get('list.json'), all = (await Promise.all(((l && l.writings) || []).filter(okPiece).map(async file => ({ file, d: await get(file) })))).filter(x => x.d && okId(x.d.id)); learn(all); return { pieces: pieces(all) }; },
-    signIn: async k => { if (!owner || !repo) throw { where: true }; const r = await api('', 'GET', null, k); if (r.permissions && !r.permissions.push) throw { status: 403 }; localStorage.setItem('wb_key', k); },
-    signOut: () => localStorage.removeItem('wb_key'),
+    signIn: async k => { if (!owner || !repo) throw { where: true }; await tryKey(k); localStorage.setItem(own + 'key', k); },
+    signOut: () => { if (box.get('wb_key') === key) localStorage.removeItem('wb_key'); box.set(own + 'key', ''); },
     put: p => inTurn(() => change(p.id, p, 'Put a piece on the website')),
     take: id => inTurn(() => change(id, null, 'Take a piece off the website')) };
 
