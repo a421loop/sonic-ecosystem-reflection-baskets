@@ -89,13 +89,21 @@
   {
    "t": "img",
    "a": "beb60e050c552ff32d7c0ed282c45d30"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "Dictate because I'm um very, very, very very very, very very, very lazy and sometimes I don't wanna write and I wanted to make sure that I actually um gave um like wrote a bunch about it so I made this and then um"
+    }
+   ]
   }
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798183817524,
+ "edited": 1798183843881,
  "pin": false,
- "rev": "my2o7tis429t",
+ "rev": "my2o8duxic7w",
  "files": {
   "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a",
   "bfd2fd282345bbb49b290b4892258de6": "sound-2.m4a",
