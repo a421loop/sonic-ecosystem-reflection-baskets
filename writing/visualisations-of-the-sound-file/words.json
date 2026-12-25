@@ -53,7 +53,7 @@
    "t": "ul",
    "r": [
     {
-     "s": "A spiral of sorts (a tree trunk)"
+     "s": "A spiral of sorts (a tree trunk). i feel quite inspired by this visualisation but i dont want to frankly learn music theory right now. "
     }
    ]
   },
@@ -68,15 +68,20 @@
   {
    "t": "ul",
    "r": []
+  },
+  {
+   "t": "img",
+   "a": "5f7504d12bc705bf250aa825b4ae2d03"
   }
  ],
  "c": "cloth",
  "made": 1798238913740,
- "edited": 1798239493447,
+ "edited": 1798240082412,
  "pin": false,
- "rev": "my3ld5c705r5",
+ "rev": "my3lprsc3p33",
  "files": {
   "76091e521cede33057911598882b9c87": "its-a-wonderful-life-the-christmas-movie.m4a",
-  "2f7ea3358768631be6e888d0b3376031": "picture.png"
+  "2f7ea3358768631be6e888d0b3376031": "picture.png",
+  "5f7504d12bc705bf250aa825b4ae2d03": "picture-2.png"
  }
 }
