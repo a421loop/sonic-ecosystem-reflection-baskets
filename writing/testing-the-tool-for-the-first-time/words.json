@@ -85,15 +85,20 @@
    "d": 6.3,
    "n": "",
    "w": "0005555686523411253422552210321222100000269232221121111101111144"
+  },
+  {
+   "t": "img",
+   "a": "beb60e050c552ff32d7c0ed282c45d30"
   }
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798183811130,
+ "edited": 1798183817524,
  "pin": false,
- "rev": "my2o7ol6gjgc",
+ "rev": "my2o7tis429t",
  "files": {
   "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a",
-  "bfd2fd282345bbb49b290b4892258de6": "sound-2.m4a"
+  "bfd2fd282345bbb49b290b4892258de6": "sound-2.m4a",
+  "beb60e050c552ff32d7c0ed282c45d30": "picture.jpg"
  }
 }
