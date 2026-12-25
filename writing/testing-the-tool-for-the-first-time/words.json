@@ -43,6 +43,14 @@
    "t": "p",
    "r": [
     {
+     "s": "I think it works. "
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
      "s": "I'm trying to find if the dictation works and I think it does um yay that that's really the good news u"
     }
    ]
@@ -70,9 +78,9 @@
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798172582845,
+ "edited": 1798172628314,
  "pin": false,
- "rev": "my2hj0sd16m7",
+ "rev": "my2hjzve1699",
  "files": {
   "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a"
  }
