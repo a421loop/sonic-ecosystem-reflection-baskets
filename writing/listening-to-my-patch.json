@@ -6,7 +6,7 @@
    "t": "p",
    "r": [
     {
-     "s": "I am listening to it"
+     "s": "I am listening to it and I am feeling "
     }
    ]
   },
@@ -30,6 +30,14 @@
    "t": "p",
    "r": [
     {
+     "s": "Another thing is the speakers on my laptop are not the best one, the highest volume is barely audible to me. I think audio wasn't the priority of a gaming laptop that cost so so much money, I am frustrated at that."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
      "s": "Questions to hold today: Should I add the number to be more? And build in a way to increase the volume of the patch within the browser?"
     }
    ]
@@ -37,7 +45,7 @@
  ],
  "c": "wildest sky",
  "made": 1798235324049,
- "edited": 1798235521415,
+ "edited": 1798235589416,
  "pin": false,
- "rev": "my3j00hzhuin"
+ "rev": "my3j1gywojrt"
 }
