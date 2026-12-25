@@ -6,7 +6,7 @@
    "t": "p",
    "r": [
     {
-     "s": "It is intersting thinking of sound files - I was playing around with ways to repersent it and right now it exist in this really cool way"
+     "s": "It is intersting thinking of sound files - I was playing around with ways to repersent it and right now it exist in this really cool way. I should take this as an excuse to record another recording. "
     }
    ]
   },
@@ -16,13 +16,21 @@
    "d": 21.4,
    "n": "its a wonderful life - the christmas movie",
    "w": "6795322211112322224311123222211111113223121222221221234333111222"
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "her"
+    }
+   ]
   }
  ],
  "c": "cloth",
  "made": 1798238913740,
- "edited": 1798239094108,
+ "edited": 1798239133847,
  "pin": false,
- "rev": "my3l4l7gv77i",
+ "rev": "my3l5fvbybjr",
  "files": {
   "76091e521cede33057911598882b9c87": "its-a-wonderful-life-the-christmas-movie.m4a"
  }
