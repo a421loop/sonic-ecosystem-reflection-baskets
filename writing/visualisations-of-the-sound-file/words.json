@@ -77,7 +77,7 @@
    "t": "p",
    "r": [
     {
-     "s": "been learning about patching and quilting - there are so many different types of patches and when all sound is represented the in the same visualisations, everytime I tap on a file, I get no real information about what I wanted it to do in this patch/writing doc, what kind of sound is it serving for my reflection"
+     "s": "been learning about patching and quilting - there are so many different types of patches and when all sound is represented the in the same visualisations, everytime I tap on a file, I get no real information about what I wanted it to do in this patch/writing doc, what kind of sound is it serving for my reflection. There are colors but they are randomly generated, so adding the purpose onto the color - is against the visual identity of this tool."
     }
    ]
   },
@@ -85,7 +85,7 @@
    "t": "p",
    "r": [
     {
-     "s": "Right now all sounds get the same patch - its linear, its classic, its not specific to the purpose. When I add a sound, I want to have a couple of patch options."
+     "s": "Right now all sounds get the same patch - its linear, its classic, its not specific to the purpose. When I add a sound, I want to have a couple of patch options. "
     }
    ]
   },
@@ -108,9 +108,9 @@
  ],
  "c": "cloth",
  "made": 1798238913740,
- "edited": 1798242019144,
+ "edited": 1798242090107,
  "pin": false,
- "rev": "my3mva6g0vhn",
+ "rev": "my3mwsxnwpv9",
  "files": {
   "76091e521cede33057911598882b9c87": "its-a-wonderful-life-the-christmas-movie.m4a",
   "2f7ea3358768631be6e888d0b3376031": "picture.png",
