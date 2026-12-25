@@ -1,0 +1,39 @@
+/* the bees, and what they leave. see bees.js */
+#air { position: fixed; inset: 0; z-index: 60; pointer-events: none; overflow: hidden; }
+.fly { position: absolute; left: 0; top: 0; width: 0; height: 0; transition: transform .14s linear; will-change: transform; }
+.fly img { position: absolute; left: -44px; top: -38px; width: 66px; animation: hum 1.7s ease-in-out infinite; } .fly.left img { scale: -1 1; left: -22px; }
+.fly b { position: absolute; left: -11px; top: 17px; transform: translateX(-50%); font-size: 13px; line-height: 17px; padding: 0 6px; white-space: nowrap; z-index: 0; }
+.fly.me { transition: none; z-index: 1; } .fly.me.glide { transition: transform .6s cubic-bezier(.3, .8, .3, 1); }
+@keyframes hum { 50% { translate: 0 -4px; } }
+html.flying, html.flying * { cursor: none !important; }
+#things { position: absolute; left: 0; top: 0; width: 0; height: 0; } #things:not(:empty)::after { content: ''; position: absolute; left: 0; top: 0; width: 1px; height: var(--low, 0); pointer-events: none; }
+.thing { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; position: absolute; display: block; text-align: left; cursor: pointer; } .thing > canvas { position: absolute; } .thing.flower { width: 73px; height: 70px; transform-origin: 50% 50%; } .thing.flower img { width: 100%; height: 100%; display: block; pointer-events: none; }
+.thing.note { padding: 15px 16.5px 13.5px; } .thing.note .says { font-size: 11.25px; } .thing.note .who { gap: 5px; font-size: 9.75px; line-height: 15px; margin-top: 6px; } .thing.note .who img { width: 25.5px; margin: -4.5px 0; } .says { position: relative; display: block; font-size: 15px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.who { position: relative; display: flex; align-items: center; gap: 7px; font-size: 13px; line-height: 20px; margin-top: 8px; } .who img { width: 34px; margin: -6px 0; flex: none; } .who b { overflow: hidden; text-overflow: ellipsis; }
+.thing.flower { touch-action: pan-y; transition: rotate .12s linear; -webkit-touch-callout: none; } .visiting #scroll { touch-action: manipulation; }
+.thing.flower::after { content: ''; position: absolute; inset: -9px; }
+.thing.flower.grew { transition: rotate .12s linear, left .45s cubic-bezier(.3, 1.5, .5, 1), top .45s cubic-bezier(.3, 1.5, .5, 1), width .45s cubic-bezier(.3, 1.5, .5, 1), height .45s cubic-bezier(.3, 1.5, .5, 1); }
+.thing.flower.new { animation: grow .55s cubic-bezier(.3, 1.5, .5, 1); } @keyframes grow { 0% { scale: .1; } }
+.thing.held { position: fixed; z-index: 45; pointer-events: none; } .thing.note.new { animation: sewn .45s cubic-bezier(.3, 1.6, .5, 1); } @keyframes sewn { 0% { scale: 1.25; } }
+/* the button, the patch to write on and the messages are drawn at three quarters size, so their words are as small as the comments */
+#corner, .write, #hint { scale: .75; } #corner, .write { transform-origin: 100% 100%; } #corner button::after, #hint button::after { content: ''; position: absolute; inset: -9px -12px; }
+#corner { position: fixed; z-index: 20; right: 52px; bottom: 50px; display: flex; gap: 18px; }
+.patch { position: relative; height: 50px; font-weight: 700; font-size: 15px; } .patch canvas { position: absolute; } .patch span { position: relative; } .patch:hover { rotate: -1.5deg; }
+#hint { position: fixed; z-index: 46; left: 50%; bottom: 36px; translate: -50% 0; transform-origin: 50% 100%; display: flex; align-items: center; gap: 18px; padding: 13px 26px; min-height: 58px; width: max-content; max-width: calc(130vw - 90px); font-size: 15px; }
+.write > canvas { position: absolute; z-index: -1; } #hint button { position: relative; font-weight: 700; min-height: 32px; text-decoration: underline; text-underline-offset: 4px; }
+.pop { position: fixed; z-index: 44; } .about { box-sizing: border-box; padding: 15px 16.5px 13.5px; font-size: 11.25px; line-height: 1.5; } .about .who { margin: 0; gap: 5px; font-size: 11.25px; } .about .who img { width: 25.5px; margin: -4.5px 0; } .about .by + .by, .about .sm { margin-top: 6px; } .about .sm { font-size: 9.75px; } .about .tx { position: relative; min-height: 0; margin-top: 9px; padding: 0; font-weight: 700; font-size: 11.25px; text-decoration: underline; text-underline-offset: 3px; } .about .tx::after { content: ''; position: absolute; inset: -12px -14px; }
+.write { right: 56px; bottom: 56px; padding: 26px 28px 16px; } .write textarea { position: relative; display: block; width: 100%; resize: none; border: 0; outline: 0; padding: 0; background: none; color: inherit; font: 16px/1.5 var(--mono); } .write textarea::placeholder { color: inherit; opacity: .75; }
+.ft { position: relative; display: flex; align-items: center; gap: 16px; margin-top: 8px; } .ft .who { flex: 1; margin: 0; } .ft button { min-height: 44px; font-size: 14px; white-space: nowrap; } .ft .go { font-weight: 700; font-size: 16px; }
+.visiting #app { grid-template-columns: minmax(0, 1fr); } .visiting #side, .visiting #quilt > img { display: none; }
+.visiting #scroll { padding: 26px max(16px, calc(100% - 640px - clamp(16px, 50% - 390px, 420px))) 150px clamp(16px, calc(50% - 390px), 420px); } .visiting #body { min-height: 30vh; }
+@media (max-width: 760px) { #corner { right: 40px; bottom: 40px; } #hint { bottom: 92px; } .write { right: 42px; bottom: 44px; } .fly img { width: 54px; left: -36px; top: -31px; } }
+@media (prefers-reduced-motion: reduce) { .fly img, .thing.new.new { animation: none; } }
+.fly.busy b { display: none; }
+#door { position: fixed; inset: 0; z-index: 70; background: var(--soil); overflow: hidden; transition: opacity .6s; } #door.gone { opacity: 0; pointer-events: none; } #door .page { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+#door .mid { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); width: min(420px, calc(100vw - 104px)); padding: 24px clamp(20px, 6vw, 26px) 26px; isolation: isolate; } #door .mid > canvas { position: absolute; z-index: -1; } #door .ask { display: block; font-size: 16px; margin-bottom: 10px; }
+#door .go { position: relative; isolation: isolate; display: block; width: 100%; min-height: 44px; margin-top: 26px; padding: 0 14px; font: 700 15px/1.4 var(--mono); text-align: center; cursor: pointer; } @media (max-width: 370px) { #door .go { font-size: 13px; padding: 0 6px; } } #door .go canvas { position: absolute; z-index: -1; } #door .go span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#door input { position: relative; display: block; width: 100%; padding: 0 0 4px; color: inherit; font: 17px/1.5 var(--mono); background: none; border: 0; border-bottom: 2px dashed currentColor; border-radius: 0; outline: 0; } #door input::placeholder { color: inherit; opacity: .75; }
+
+/* while a menu is open the other bees and the names step aside, so its words can be read */
+body:has(.card) .fly:not(.me), body:has(.card) .fly b { opacity: 0; }
+html:not(.visiting) #hint { bottom: 98px; }

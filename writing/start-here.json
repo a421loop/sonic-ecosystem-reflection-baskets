@@ -1,0 +1,107 @@
+{
+ "id": "start-here",
+ "title": "start here",
+ "c": "wildest yolk",
+ "made": 1798165930384,
+ "edited": 1798165930384,
+ "pin": false,
+ "rev": "1",
+ "body": [
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "This is my writing basket. Every patch on the quilt is something I wrote, and you can open any of them."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "r": [
+    {
+     "s": "finding your way"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Press a patch to read it."
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Press the basket in the top corner to come back to the quilt."
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Search looks through every word. The star shows my favorites."
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Press a highlighted tag in a writing to see the others that share it."
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Press the triangle on a sound to hear it."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "r": [
+    {
+     "s": "leaving something"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Double tap an empty spot to plant a flower. Double tap a flower that is already there to help it grow."
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Press comment, write something, then choose where to sew it on."
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "Changed your mind? Press your own flower or comment to delete it."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "The bees are other people reading right now. Take your time."
+    }
+   ]
+  }
+ ]
+}
