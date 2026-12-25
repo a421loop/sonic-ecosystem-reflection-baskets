@@ -50,9 +50,13 @@
    "t": "p",
    "r": [
     {
-     "s": "But is all media I am listneing to affecting to work? NO. sometimes i just listen to DJ dave because spotify or youtube decided I would. Maybe Nodal points? But not all things that I am infleucned by are nodal points. I pasted para 3 and 4 into claude and asked claude to generate 100 words that are between consumption and attention, and it one of the categories called "
+     "s": "But is all media I am listneing to affecting to work? NO. sometimes i just listen to DJ dave because spotify or youtube decided I would. Maybe Nodal points? But not all things that I am infleucned by are nodal points. I pasted para 3 and 4 into claude and asked claude to generate 100 words that are between consumption and attention, and it one of the categories called it stayed with me layed lingering "
     }
    ]
+  },
+  {
+   "t": "img",
+   "a": "749680be6088a9238b4ba5151de6f08c"
   },
   {
    "t": "p",
@@ -69,7 +73,10 @@
  ],
  "c": "talk magazine",
  "made": 1798233847878,
- "edited": 1798236368138,
+ "edited": 1798236411342,
  "pin": false,
- "rev": "my3ji5u2g1mm"
+ "rev": "my3jj366i2q1",
+ "files": {
+  "749680be6088a9238b4ba5151de6f08c": "picture.png"
+ }
 }
