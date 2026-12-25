@@ -29,7 +29,15 @@
    "t": "h",
    "r": [
     {
-     "s": "what does this make hard? Do i wanna annoate on top of images?"
+     "s": "what does this make hard? "
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "r": [
+    {
+     "s": "- Do i wanna annoate on top of images? yes? but lets wait a couple days before we add things"
     }
    ]
   },
@@ -62,9 +70,9 @@
  ],
  "c": "ecal tour",
  "made": 1798171326779,
- "edited": 1798172409614,
+ "edited": 1798172488058,
  "pin": false,
- "rev": "my2hfb4eu2aj",
+ "rev": "my2hgznev0rs",
  "files": {
   "25ae2c09d2a3ac034cdc82a6aa70d7c1": "sound.m4a"
  }
