@@ -1,0 +1,29 @@
+{
+ "id": "pmy3l0q18gnhdvk",
+ "title": "Visualisations of the sound file",
+ "body": [
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "It is intersting thinking of sound files - I was playing around with ways to repersent it and right now it exist in this really cool way"
+    }
+   ]
+  },
+  {
+   "t": "snd",
+   "a": "76091e521cede33057911598882b9c87",
+   "d": 21.4,
+   "n": "its a wonderful life - the christmas movie",
+   "w": "6795322211112322224311123222211111113223121222221221234333111222"
+  }
+ ],
+ "c": "cloth",
+ "made": 1798238913740,
+ "edited": 1798239094108,
+ "pin": false,
+ "rev": "my3l4l7gv77i",
+ "files": {
+  "76091e521cede33057911598882b9c87": "its-a-wonderful-life-the-christmas-movie.m4a"
+ }
+}
