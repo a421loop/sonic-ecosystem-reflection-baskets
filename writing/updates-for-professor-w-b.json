@@ -34,7 +34,7 @@
    "t": "ul",
    "r": [
     {
-     "s": "my visual language feels very developed. "
+     "s": "my visual language feels very developed. I no longer feel the need to design things from scratch. I think for this body of work, the patch"
     }
    ]
   },
@@ -77,11 +77,31 @@
      "s": "Here is an image for that: "
     }
    ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "Things I wanna explore"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "I have been looking at how to sew so I can make a q"
+    }
+   ]
   }
  ],
  "c": "dream",
  "made": 1798231786560,
- "edited": 1798232598791,
+ "edited": 1798232993978,
  "pin": false,
- "rev": "my3h9ddzeq4b"
+ "rev": "my3hhubexhbp"
 }
