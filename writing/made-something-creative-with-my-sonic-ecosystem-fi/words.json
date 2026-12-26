@@ -1,6 +1,6 @@
 {
  "id": "pmy3nu8jmsrbdul",
- "title": "MADE SOMETHING CREATIVE WITH MY SONIC ECOSYSTEM- Cookies and Care",
+ "title": "MADE SOMETHING CREATIVE WITH MY SONIC ECOSYSTEM - first timeeeee - Cookies and Care",
  "body": [
   {
    "t": "p",
@@ -34,14 +34,19 @@
   {
    "t": "img",
    "a": "ed4e39819b00ea9fd1e3ea7a86e3fbe4"
+  },
+  {
+   "t": "img",
+   "a": "5ee428a3f73178226336f4ce575c943a"
   }
  ],
  "c": "oolong",
  "made": 1798243649986,
- "edited": 1798244133911,
+ "edited": 1798244200105,
  "pin": false,
- "rev": "my3o4lxzhwdl",
+ "rev": "my3o610p306g",
  "files": {
-  "ed4e39819b00ea9fd1e3ea7a86e3fbe4": "picture.png"
+  "ed4e39819b00ea9fd1e3ea7a86e3fbe4": "picture.png",
+  "5ee428a3f73178226336f4ce575c943a": "picture-2.png"
  }
 }
