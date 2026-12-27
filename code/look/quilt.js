@@ -1,7 +1,7 @@
 /* the full view: every piece is a patch of one blanket with its own basket. the shapes are worked out the way the basket garden does it */
 const QUILT = (() => {
-  const { mix, mk, rng, hash } = CR, SOIL = PAINT.SOIL, KEYS = [5, 6, 7, 8, 9], IMG = {}, N4 = [[1, 0], [-1, 0], [0, 1], [0, -1]];
-  const ready = Promise.all(KEYS.flatMap(k => ['b', 'f'].map(t => { const i = IMG[t + k] = new Image(); i.src = 'art/baskets/' + t + k + '.png'; return i.decode().catch(() => {}); })));
+  const { mix, mk, rng, hash } = CR, SOIL = PAINT.SOIL, PHONE = [5, 6, 7, 8, 9], LAPTOP = [0, 1, 2], IMG = {}, N4 = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+  const ready = Promise.all([...PHONE, ...LAPTOP].flatMap(k => ['b', 'f'].map(t => { const i = IMG[t + k] = new Image(); i.src = 'art/baskets/' + t + k + '.png'; return i.decode().catch(() => {}); })));
 
   const kept = new Map();   // the last few layouts
   // stars: which ones have a star. first: the one with the sewing pin, or -1
@@ -64,16 +64,27 @@ const QUILT = (() => {
   }
 
   // one patch on its own canvas, only as big as the patch
-  function paint(cv, L, i, { c, kind, star, first, fade = 0, bare }){
+  // a line round the patch, some way in from its edge, for the stitches of a private piece
+  function inside(L, i, gap){ const { own, w, h, q } = L, s = L.sites[i], W = s.x1 - s.x0 + 5, H = s.y1 - s.y0 + 5, d = new Uint16Array(W * H), Q = [], D = Math.max(2, Math.round(gap / q)), mine = (x, y) => { const X = x + s.x0 - 2, Y = y + s.y0 - 2; return X >= 0 && Y >= 0 && X < w && Y < h && own[Y * w + X] === i; };
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (!mine(x, y)) { d[y * W + x] = 1; Q.push(y * W + x); } for (let k = 0; k < Q.length; k++) { const p = Q[k], x = p % W; if (d[p] > D) break; for (const m of [x < W - 1 ? p + 1 : -1, x ? p - 1 : -1, p + W, p - W]) if (m >= 0 && m < W * H && !d[m]) { d[m] = d[p] + 1; Q.push(m); } }
+    const deep = (x, y) => x >= 0 && y >= 0 && x < W && y < H && !d[y * W + x], seen = new Uint8Array(W * H); let best = [];
+    for (let k = 0; k < W * H; k++) { if (d[k] || seen[k]) continue; const part = [k]; seen[k] = 1; for (let c = 0; c < part.length; c++) { const p = part[c], x = p % W, y = p / W | 0; for (const [a, b] of N4) if (deep(x + a, y + b) && !seen[(y + b) * W + x + a]) { seen[(y + b) * W + x + a] = 1; part.push((y + b) * W + x + a); } } if (part.length > best.length) best = part; }
+    if (best.length < 40) return []; const R = [[1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1], [1, -1]], x0 = best[0] % W, y0 = best[0] / W | 0, out = []; let x = x0, y = y0, dir = 0;
+    do { out.push([x, y]); let k = 0; for (; k < 8; k++) { const t = (dir + 6 + k) % 8; if (deep(x + R[t][0], y + R[t][1])) { x += R[t][0]; y += R[t][1]; dir = t; break; } } if (k === 8) return []; } while ((x !== x0 || y !== y0) && out.length < 20000);
+    const n = out.length, r = Math.max(2, Math.round(10 / q)); return out.map((_, k) => { let a = 0, b = 0; for (let j = -r; j <= r; j++) { const p = out[(k + j + n * 2) % n]; a += p[0]; b += p[1]; } return [(a / (2 * r + 1) + s.x0 - 2) * q, (b / (2 * r + 1) + s.y0 - 2) * q]; }).filter((_, k) => k % 3 === 0); }
+
+  function paint(cv, L, i, { c, kind, phone, star, first, priv, fade = 0, bare }){
     const { own, w, h, q } = L, s = L.sites[i], x0 = s.x0 - 2, y0 = s.y0 - 2, bw = s.x1 - s.x0 + 5, bh = s.y1 - s.y0 + 5, W = bw * q, H = bh * q, k = Math.min(devicePixelRatio || 1, 2), C = PAINT.combo(c), bg = mix(C.bg, SOIL, fade), ink = mix(C.raw, SOIL, fade);
     const low = mk(bw, bh), lg = low.getContext('2d'), im = lg.createImageData(bw, bh), ed = lg.createImageData(bw, bh), at = (x, y) => x >= 0 && y >= 0 && x < w && y < h && own[y * w + x] === i;
-    for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) { const X = x + x0, Y = y + y0; if (!at(X, Y)) continue; const inner = at(X + 2, Y) && at(X - 2, Y) && at(X, Y + 2) && at(X, Y - 2) && at(X + 1, Y + 1) && at(X - 1, Y - 1) && at(X + 1, Y - 1) && at(X - 1, Y + 1); (inner ? im : ed).data[(y * bw + x) * 4 + 3] = 255; }
+    for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) { const X = x + x0, Y = y + y0; if (!at(X, Y)) continue; const inner = at(X + 2, Y) && at(X - 2, Y) && at(X, Y + 2) && at(X, Y - 2) && at(X + 1, Y + 1) && at(X - 1, Y - 1) && at(X + 1, Y - 1) && at(X - 1, Y + 1); (inner || window.CHADAR ? im : ed).data[(y * bw + x) * 4 + 3] = 255; }
     const up = (d, blur) => { lg.putImageData(d, 0, 0); const M = mk(W, H), g = M.getContext('2d'); g.imageSmoothingQuality = 'high'; g.filter = `blur(${blur}px)`; g.drawImage(low, 0, 0, W, H); return M; };
-    const T = mk(W, H), tg = T.getContext('2d'); PAINT.tex(tg, up(im, .6), bg); CR.colorIn(tg, up(ed, .5), mix(bg, ink, .5), 'e' + c + i, 3, 2, .9);
+    const T = mk(W, H), tg = T.getContext('2d'); PAINT.tex(tg, up(im, .6), bg); if (!window.CHADAR) CR.colorIn(tg, up(ed, .5), mix(bg, ink, .5), 'e' + c + i, 3, 2, .9);
     cv.width = W * k; cv.height = H * k; const g = cv.getContext('2d'); g.scale(k, k); g.imageSmoothingQuality = 'high'; g.drawImage(T, 0, 0, W, H); g.translate(-x0 * q, -y0 * q);
-    const key = KEYS[hash(kind) % KEYS.length], b = IMG['b' + key], f = IMG['f' + key]; if (!bare && b.naturalWidth && f.naturalWidth) { const hh = s.bw * b.naturalHeight / b.naturalWidth, x = s.cx - s.bw / 2, y = s.cy - hh / 2 - 8; g.drawImage(CR.tint(f, mix(mix(C.raw, '#000000', .7), SOIL, fade)), x, y, s.bw, hh); g.drawImage(CR.tint(b, ink), x, y, s.bw, hh); }
+    if (priv || window.CHADAR) { const p = inside(L, i, 15); if (p.length > 8) PAINT.stitches(g, p, 'q' + kind, mix(priv ? PAINT.secret(C) : PAINT.sewing(C), SOIL, fade), 2.8); }
+    // the same baskets as in the sonic ecosystem: a round one for what was started on a phone, a flat one for the laptop, the iPad and everything else
+    const KEYS = phone ? PHONE : LAPTOP, key = KEYS[hash(kind) % KEYS.length], b = IMG['b' + key], f = IMG['f' + key]; if (!bare && b.naturalWidth && f.naturalWidth) { const hh = s.bw * b.naturalHeight / b.naturalWidth, x = s.cx - s.bw / 2, y = s.cy - hh / 2 - 8; g.drawImage(CR.tint(f, mix(mix(C.raw, '#000000', .7), SOIL, fade)), x, y, s.bw, hh); g.drawImage(CR.tint(b, ink), x, y, s.bw, hh); }
     if (first) PAINT.pushPin(g, s.cx + s.bw * .5, s.cy - 22, C, fade, 27);
-    if (star) { const sy = s.cy - s.bw * .4, p = Array.from({ length: 11 }, (_, j) => { const R = j % 2 ? 6 : 14, a = -Math.PI / 2 + j * Math.PI / 5; return [s.sx + R * Math.cos(a), sy + R * Math.sin(a)]; }); g.beginPath(); p.forEach(([x, y], j) => j ? g.lineTo(x, y) : g.moveTo(x, y)); g.fillStyle = mix('#ffd700', SOIL, fade); g.fill(); CR.line(g, p, 3, mix('#c9a400', SOIL, fade), kind); }
+    if (star) { const sy = s.cy - s.bw * .4, p = Array.from({ length: 11 }, (_, j) => { const R = j % 2 ? 6 : 14, a = -Math.PI / 2 + j * Math.PI / 5; return [s.sx + R * Math.cos(a), sy + R * Math.sin(a)]; }); g.beginPath(); p.forEach(([x, y], j) => j ? g.lineTo(x, y) : g.moveTo(x, y)); g.fillStyle = mix(PAINT.starOn(C), SOIL, fade); g.fill(); CR.line(g, p, 3, mix('#c9a400', SOIL, fade), kind); }
   }
   const box = (L, i) => { const s = L.sites[i]; return { x: (s.x0 - 2) * L.q, y: (s.y0 - 2) * L.q, w: (s.x1 - s.x0 + 5) * L.q, h: (s.y1 - s.y0 + 5) * L.q }; };
   const at = (L, x, y) => { const X = Math.floor(x / L.q), Y = Math.floor(y / L.q); return X < 0 || Y < 0 || X >= L.w || Y >= L.h ? -1 : L.own[Y * L.w + X]; };
