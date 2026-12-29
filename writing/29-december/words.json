@@ -160,7 +160,14 @@
      "u": "https://sublime.app/card/www-tiktok-com-lizneyworldd-video-7698660547801206029?autoplay=true"
     },
     {
-     "s": " "
+     "s": " ("
+    },
+    {
+     "s": "https://docs.google.com/document/d/1XNBZ57QhtdCpx2Rym-iQiyKe_b481rCJVgWytr-JhLM/edit?tab=t.0",
+     "u": "https://docs.google.com/document/d/1XNBZ57QhtdCpx2Rym-iQiyKe_b481rCJVgWytr-JhLM/edit?tab=t.0"
+    },
+    {
+     "s": ")"
     }
    ]
   },
@@ -275,9 +282,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798569393820,
+ "edited": 1798569410817,
  "pin": false,
- "rev": "my91s23g9x9j",
+ "rev": "my91sf7lx45u",
  "files": {
   "55cf0fd4d065db6fe307c797473d5352": "picture.png",
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture-2.jpg",
