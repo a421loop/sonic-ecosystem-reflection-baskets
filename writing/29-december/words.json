@@ -53,18 +53,6 @@
   },
   {
    "t": "p",
-   "r": []
-  },
-  {
-   "t": "p",
-   "r": []
-  },
-  {
-   "t": "p",
-   "r": []
-  },
-  {
-   "t": "p",
    "r": [
     {
      "s": "It was very uncomfortable to be in that cruise with "
@@ -208,10 +196,10 @@
    "a": "548827bb847cd11254f80028c9883a48",
    "ad": 1798567375652,
    "at": [
-    0.1051,
-    -1392
+    -0.3749,
+    -1350
    ],
-   "w": 171,
+   "w": 88,
    "q": 1.778
   },
   {
@@ -228,9 +216,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798568217844,
+ "edited": 1798568225751,
  "pin": false,
- "rev": "my912upg5vrc",
+ "rev": "my9130t3nykw",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
