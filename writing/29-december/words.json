@@ -34,7 +34,16 @@
      }
     },
     {
-     "s": ", on a ship/cruise Annabelle and I took on our last day there I think. I remember the dancers and how I felt uncomfortable being a tourist, exploiting a culture that felt very  similar to mine. Buying from shopkeepers who could have being my neighbours. Watching people dance that "
+     "s": ", on a "
+    },
+    {
+     "s": "ship/cruise",
+     "k": {
+      "a": "c2e61dac92065d8ac8846fe1348d0b14"
+     }
+    },
+    {
+     "s": " Annabelle and I took on our last day there I think. I remember the dancers and how I felt uncomfortable being a tourist, exploiting a culture that felt very  similar to mine. Buying from shopkeepers who could have being my neighbours. Watching people dance that "
     },
     {
      "s": "I felt a sense of similarity with",
@@ -142,24 +151,13 @@
   },
   {
    "t": "img",
-   "a": "27293aac450e099b8b20eb005829deac",
-   "ad": 1798567138404,
-   "at": [
-    1.0825,
-    -1474
-   ],
-   "w": 192,
-   "q": 1.778
-  },
-  {
-   "t": "img",
    "a": "c2e61dac92065d8ac8846fe1348d0b14",
    "ad": 1798567139095,
    "at": [
-    1.009,
-    -1498
+    0.9943,
+    -1162
    ],
-   "w": 247,
+   "w": 138,
    "q": 1.778
   },
   {
@@ -216,18 +214,17 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798568225751,
+ "edited": 1798568259872,
  "pin": false,
- "rev": "my9130t3nykw",
+ "rev": "my913r4whadt",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
-  "27293aac450e099b8b20eb005829deac": "picture-3.jpg",
-  "c2e61dac92065d8ac8846fe1348d0b14": "picture-4.jpg",
-  "d30a55d8ca804bc39dc5bacda6b76d3d": "picture-5.jpg",
-  "547b73190b669e14ab6b2a9db30036fe": "picture-6.jpg",
-  "d39141fde4daa917ac93ac64369d6b3d": "picture-7.jpg",
-  "548827bb847cd11254f80028c9883a48": "picture-8.jpg",
-  "474a946dfe1d263a9c573d8a3b9a5061": "picture-9.jpg"
+  "c2e61dac92065d8ac8846fe1348d0b14": "picture-3.jpg",
+  "d30a55d8ca804bc39dc5bacda6b76d3d": "picture-4.jpg",
+  "547b73190b669e14ab6b2a9db30036fe": "picture-5.jpg",
+  "d39141fde4daa917ac93ac64369d6b3d": "picture-6.jpg",
+  "548827bb847cd11254f80028c9883a48": "picture-7.jpg",
+  "474a946dfe1d263a9c573d8a3b9a5061": "picture-8.jpg"
  }
 }
