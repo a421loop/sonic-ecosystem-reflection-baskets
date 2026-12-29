@@ -105,7 +105,16 @@
    "t": "p",
    "r": [
     {
-     "s": "I remember AB saying that \"she wants to see a pretty lady\", while the belly dancer was dancing around every man. She skipped us, I wonder why. I remember going outside, and he pointing out fish in the water. I was in awe of the water...its a kind of awe reserved for firsts."
+     "s": "I remember AB saying that \"she wants to see a pretty lady\", while the belly dancer was dancing around every man. She skipped us, I wonder why. I remember going outside, and he pointing out fish in the water. I was in "
+    },
+    {
+     "s": "awe of the water",
+     "k": {
+      "a": "547b73190b669e14ab6b2a9db30036fe"
+     }
+    },
+    {
+     "s": "...its a kind of awe reserved for firsts. I remember looking up and being so in disbelief that I was seeing the same country the characters in my favourite bollywood "
     }
    ]
   },
@@ -219,9 +228,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567881364,
+ "edited": 1798567947654,
  "pin": false,
- "rev": "my90vn2s42hs",
+ "rev": "my90x286ayrv",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
