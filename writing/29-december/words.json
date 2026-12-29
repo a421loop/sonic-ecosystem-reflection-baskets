@@ -105,7 +105,13 @@
   {
    "t": "img",
    "a": "1a06ca3a088c03adfe6e61ce2131f3f3",
-   "ad": 1798567138239
+   "ad": 1798567138239,
+   "at": [
+    0.9551,
+    -972
+   ],
+   "w": 155,
+   "q": 1.501
   },
   {
    "t": "img",
@@ -183,9 +189,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567294124,
+ "edited": 1798567304374,
  "pin": false,
- "rev": "my90j1ykuieb",
+ "rev": "my90j9va0nnm",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "5835ce054432309178e9513ef8c737eb": "picture-2.jpg",
