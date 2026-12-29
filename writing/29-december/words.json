@@ -30,6 +30,22 @@
   },
   {
    "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
    "r": [
     {
      "s": "It was very uncomfortable to be in that cruise with people essentially dancing, and while it felt like they were not dancing for me, it did feel uncomfortable that I was enabling it without knowing what it means, by paying for them. "
@@ -54,6 +70,19 @@
    ]
   },
   {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "I remmeber",
+     "b": 1
+    }
+   ]
+  },
+  {
    "t": "img",
    "a": "7b6293cc80ac3e822f20e77d7bcf0033",
    "ad": 1798567136556,
@@ -61,51 +90,7 @@
     -0.7298,
     -753
    ],
-   "w": 196,
-   "q": 1.501
-  },
-  {
-   "t": "img",
-   "a": "5835ce054432309178e9513ef8c737eb",
-   "ad": 1798567137127,
-   "at": [
-    -0.3486,
-    -1071
-   ],
-   "w": 133,
-   "q": 1.778
-  },
-  {
-   "t": "img",
-   "a": "af6b0e901cd7b67442c3933965482540",
-   "ad": 1798567137205,
-   "at": [
-    -0.5363,
-    -700
-   ],
-   "w": 269,
-   "q": 1.778
-  },
-  {
-   "t": "img",
-   "a": "a57fb20b87857d2fae71e7380999e832",
-   "ad": 1798567137903,
-   "at": [
-    -0.5118,
-    -1095
-   ],
-   "w": 299,
-   "q": 1.778
-  },
-  {
-   "t": "img",
-   "a": "1a06ca3a088c03adfe6e61ce2131f3f3",
-   "ad": 1798567138239,
-   "at": [
-    0.9551,
-    -972
-   ],
-   "w": 155,
+   "w": 136,
    "q": 1.501
   },
   {
@@ -175,10 +160,10 @@
    "a": "548827bb847cd11254f80028c9883a48",
    "ad": 1798567375652,
    "at": [
-    0.9771,
-    -821
+    0.2439,
+    -827
    ],
-   "w": 272,
+   "w": 171,
    "q": 1.778
   },
   {
@@ -186,31 +171,27 @@
    "a": "474a946dfe1d263a9c573d8a3b9a5061",
    "ad": 1798567375738,
    "at": [
-    1.1804,
-    -706
+    0.5596,
+    -879
    ],
-   "w": 279,
+   "w": 190,
    "q": 1.778
   }
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567395885,
+ "edited": 1798567464342,
  "pin": false,
- "rev": "my90l8h9n8w7",
+ "rev": "my90mpaue0de",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
-  "5835ce054432309178e9513ef8c737eb": "picture-2.jpg",
-  "af6b0e901cd7b67442c3933965482540": "picture-3.jpg",
-  "a57fb20b87857d2fae71e7380999e832": "picture-4.jpg",
-  "1a06ca3a088c03adfe6e61ce2131f3f3": "picture-5.jpg",
-  "a29cd33914f272495165983471ab2a76": "picture-6.jpg",
-  "27293aac450e099b8b20eb005829deac": "picture-7.jpg",
-  "c2e61dac92065d8ac8846fe1348d0b14": "picture-8.jpg",
-  "d30a55d8ca804bc39dc5bacda6b76d3d": "picture-9.jpg",
-  "547b73190b669e14ab6b2a9db30036fe": "picture-10.jpg",
-  "d39141fde4daa917ac93ac64369d6b3d": "picture-11.jpg",
-  "548827bb847cd11254f80028c9883a48": "picture-12.jpg",
-  "474a946dfe1d263a9c573d8a3b9a5061": "picture-13.jpg"
+  "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
+  "27293aac450e099b8b20eb005829deac": "picture-3.jpg",
+  "c2e61dac92065d8ac8846fe1348d0b14": "picture-4.jpg",
+  "d30a55d8ca804bc39dc5bacda6b76d3d": "picture-5.jpg",
+  "547b73190b669e14ab6b2a9db30036fe": "picture-6.jpg",
+  "d39141fde4daa917ac93ac64369d6b3d": "picture-7.jpg",
+  "548827bb847cd11254f80028c9883a48": "picture-8.jpg",
+  "474a946dfe1d263a9c573d8a3b9a5061": "picture-9.jpg"
  }
 }
