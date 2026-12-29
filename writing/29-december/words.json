@@ -64,7 +64,7 @@
    "t": "p",
    "r": [
     {
-     "s": "I no longer think in such binary but it was interesting getting to reexperience those thoughts becuase of this recording ",
+     "s": "I no longer think in such binary but it was interesting getting to reexperience those thoughts becuase of this recording",
      "b": 1
     }
    ]
@@ -77,10 +77,17 @@
    "t": "p",
    "r": [
     {
-     "s": "I remmeber",
-     "b": 1
+     "s": "I remember AB getting that \"she wants to see a pretty lady\", while "
     }
    ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
   },
   {
    "t": "img",
@@ -180,9 +187,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567464342,
+ "edited": 1798567516759,
  "pin": false,
- "rev": "my90mpaue0de",
+ "rev": "my90ntqvq6xy",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
