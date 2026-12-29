@@ -77,9 +77,13 @@
    "t": "p",
    "r": [
     {
-     "s": "I remember AB saying that \"she wants to see a pretty lady\", while the belly dancer was dancing around every man. She skipped us, probably because she didnt really "
+     "s": "I remember AB saying that \"she wants to see a pretty lady\", while the belly dancer was dancing around every man. She skipped us, I wonder why. "
     }
    ]
+  },
+  {
+   "t": "p",
+   "r": []
   },
   {
    "t": "p",
@@ -167,8 +171,8 @@
    "a": "548827bb847cd11254f80028c9883a48",
    "ad": 1798567375652,
    "at": [
-    0.2439,
-    -827
+    0.2961,
+    -1053
    ],
    "w": 171,
    "q": 1.778
@@ -178,8 +182,8 @@
    "a": "474a946dfe1d263a9c573d8a3b9a5061",
    "ad": 1798567375738,
    "at": [
-    0.5596,
-    -879
+    0.7343,
+    -1096
    ],
    "w": 190,
    "q": 1.778
@@ -187,9 +191,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567599604,
+ "edited": 1798567722722,
  "pin": false,
- "rev": "my90plo4wppq",
+ "rev": "my90s8o256xb",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
