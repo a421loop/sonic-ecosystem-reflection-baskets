@@ -39,7 +39,8 @@
     {
      "s": "ship/cruise",
      "k": {
-      "a": "c2e61dac92065d8ac8846fe1348d0b14"
+      "a": "c2e61dac92065d8ac8846fe1348d0b14",
+      "b": "0.4759:-0.2642"
      }
     },
     {
@@ -48,7 +49,8 @@
     {
      "s": "I felt a sense of similarity with",
      "k": {
-      "a": "474a946dfe1d263a9c573d8a3b9a5061"
+      "a": "474a946dfe1d263a9c573d8a3b9a5061",
+      "b": "0.2891:-0.2817"
      }
     },
     {
@@ -318,9 +320,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798575679721,
+ "edited": 1798575690422,
  "pin": false,
- "rev": "my95isbt14kx",
+ "rev": "my95j0l2a1xx",
  "files": {
   "55cf0fd4d065db6fe307c797473d5352": "picture.png",
   "268a5f18fa97738445682603d1a40cff": "video.mp4",
