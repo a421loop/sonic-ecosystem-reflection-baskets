@@ -48,7 +48,16 @@
    "t": "p",
    "r": [
     {
-     "s": "It was very uncomfortable to be in that cruise with dancers, and while it felt like they were not dancing for me, it did feel uncomfortable that I was enabling it without knowing what it means, by paying for them. "
+     "s": "It was very uncomfortable to be in that cruise with "
+    },
+    {
+     "s": "dancers",
+     "k": {
+      "a": "548827bb847cd11254f80028c9883a48"
+     }
+    },
+    {
+     "s": ", and while it felt like they were not dancing for me, it did feel uncomfortable that I was enabling it without knowing what it means, by paying for them. "
     }
    ]
   },
@@ -191,9 +200,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567763583,
+ "edited": 1798567773411,
  "pin": false,
- "rev": "my90t473ecd9",
+ "rev": "my90tbs3qhif",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
