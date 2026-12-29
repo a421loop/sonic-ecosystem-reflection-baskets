@@ -24,7 +24,16 @@
    "t": "p",
    "r": [
     {
-     "s": "Ah this was in Istanbul, on a ship/cruise Annabelle and I took on our last day there I think. I remember the dancers and how I felt uncomfortable being a tourist, exploiting a culture that felt very  similar to mine. Buying from shopkeepers who could have being my neighbours. Watching people dance that I felt a sense of similarity with that I haven't felt anywhere I had travelled to before. "
+     "s": "Ah this was in Istanbul, on a ship/cruise Annabelle and I took on our last day there I think. I remember the dancers and how I felt uncomfortable being a tourist, exploiting a culture that felt very  similar to mine. Buying from shopkeepers who could have being my neighbours. Watching people dance that "
+    },
+    {
+     "s": "I felt a sense of similarity with",
+     "k": {
+      "a": "474a946dfe1d263a9c573d8a3b9a5061"
+     }
+    },
+    {
+     "s": " that I haven't felt anywhere I had travelled to before. "
     }
    ]
   },
@@ -200,9 +209,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798567800545,
+ "edited": 1798567808759,
  "pin": false,
- "rev": "my90twptaid3",
+ "rev": "my90u31z0xch",
  "files": {
   "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
   "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
