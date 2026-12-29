@@ -121,7 +121,16 @@
      }
     },
     {
-     "s": " and it was a disbelief that filled me with a heart full of gratitude, and more disbelief. Usually when I travel to places, I have fun, but I am rarely in so much disbelief that I, from my world, with it somewhat still tetherered to me, was able to stand on this world, and walk its street. My inner worlds felt full of disbelief, yet no on that cruise seemed to be effected by my worlds pausing, for me to realise far away streets i can walk in without anyone on the street realising how impossible this seemed to me as a child. I did not think i would ever see the sea or the ocean, yet that night, I looked at the water soo closely I could see the bubbles, so many bubbles, some of which are fish, but to me, they all looked like bubbles. I could hear it clashing the ship, I could feel it moving my body, its wind assaulting my bones, as if to say, you are seeing the sea!!!"
+     "s": " and it was a disbelief that filled me with a heart full of gratitude, and more disbelief. Usually when I travel to places, I have fun, but I am rarely in so much disbelief that I, from my world, with it somewhat still tetherered to me, was able to stand on this world, and walk its street. My inner worlds felt full of disbelief, yet no on that cruise seemed to be effected by my worlds pausing, for me to realise far away streets i can walk in without anyone on the street realising how impossible this seemed to me as a child. I did not think i would ever see the sea or the ocean, yet that night, I looked at the water soo closely I could see the bubbles, so many bubbles, some of which are fish, but to me, they all looked like bubbles. I could hear it clashing the ship, I could feel it moving my body, its wind assaulting my bones, as if to say, you are seeing the "
+    },
+    {
+     "s": "sea",
+     "k": {
+      "a": "268a5f18fa97738445682603d1a40cff"
+     }
+    },
+    {
+     "s": "!!!"
     }
    ]
   },
@@ -309,9 +318,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798575630300,
+ "edited": 1798575650207,
  "pin": false,
- "rev": "my95hq70l3p0",
+ "rev": "my95i5jznpb3",
  "files": {
   "55cf0fd4d065db6fe307c797473d5352": "picture.png",
   "268a5f18fa97738445682603d1a40cff": "video.mp4",
