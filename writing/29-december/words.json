@@ -111,9 +111,21 @@
      }
     },
     {
-     "s": "...its a kind of awe reserved for firsts. I remember looking up at the city lights, the masjid, the lighthouse in the middle of the water and being so in disbelief that I was seeing the same country the characters in my favourite bollywood movie were, a decade ish ago. I was in disbelief at the places i'd been able to see a lot in Istanbul for some reason. Usually when I travel to places, I have fun, but I am rarely in so much disbelief that I, from my world, with it somewhat still tetherered to me, was able to stand on this world, and walk its street. My inner worlds felt full of disbelief, yet no on that cruise seemed to be effected by my worlds pausing, for me to realise far away streets i can walk in without anyone on the street realising how impossible this seemed to me as a child. i have seen the sky from so many places. I am in disbelief. "
+     "s": "...its a kind of awe reserved for firsts. I remember looking up at the city lights, the masjid, the lighthouse i and being so in disbelief that I was seeing the same country the characters in my favourite bollywood movie were, a decade ish ago. I was in disbelief at the places i'd been able to see a lot in Istanbul for some reason. Usually when I travel to places, I have fun, but I am rarely in so much disbelief that I, from my world, with it somewhat still tetherered to me, was able to stand on this world, and walk its street. My inner worlds felt full of disbelief, yet no on that cruise seemed to be effected by my worlds pausing, for me to realise far away streets i can walk in without anyone on the street realising how impossible this seemed to me as a child. i have seen the sky from so many places. I am in disbelief. "
     }
    ]
+  },
+  {
+   "t": "img",
+   "a": "55cf0fd4d065db6fe307c797473d5352",
+   "ad": 1798568441410,
+   "at": [
+    -0.4959,
+    -271
+   ],
+   "s": "https://imgs.search.brave.com/AcEmi1Hp4u_FWPa5-2fqSmJHpGvaKwpQzApsK3oInq8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pZHNi/LnRtZ3J1cC5jb20u/dHIvbHkvdXBsb2Fk/cy9pbWFnZXMvMjAy/MS8wNi8yMi8xMjM2/NjcuanBn",
+   "w": 256,
+   "q": 1.501
   },
   {
    "t": "p",
@@ -214,17 +226,18 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798568377970,
+ "edited": 1798568465490,
  "pin": false,
- "rev": "my916a9eemm6",
+ "rev": "my9185sizlos",
  "files": {
-  "7b6293cc80ac3e822f20e77d7bcf0033": "picture.jpg",
-  "a29cd33914f272495165983471ab2a76": "picture-2.jpg",
-  "c2e61dac92065d8ac8846fe1348d0b14": "picture-3.jpg",
-  "d30a55d8ca804bc39dc5bacda6b76d3d": "picture-4.jpg",
-  "547b73190b669e14ab6b2a9db30036fe": "picture-5.jpg",
-  "d39141fde4daa917ac93ac64369d6b3d": "picture-6.jpg",
-  "548827bb847cd11254f80028c9883a48": "picture-7.jpg",
-  "474a946dfe1d263a9c573d8a3b9a5061": "picture-8.jpg"
+  "55cf0fd4d065db6fe307c797473d5352": "picture.png",
+  "7b6293cc80ac3e822f20e77d7bcf0033": "picture-2.jpg",
+  "a29cd33914f272495165983471ab2a76": "picture-3.jpg",
+  "c2e61dac92065d8ac8846fe1348d0b14": "picture-4.jpg",
+  "d30a55d8ca804bc39dc5bacda6b76d3d": "picture-5.jpg",
+  "547b73190b669e14ab6b2a9db30036fe": "picture-6.jpg",
+  "d39141fde4daa917ac93ac64369d6b3d": "picture-7.jpg",
+  "548827bb847cd11254f80028c9883a48": "picture-8.jpg",
+  "474a946dfe1d263a9c573d8a3b9a5061": "picture-9.jpg"
  }
 }
