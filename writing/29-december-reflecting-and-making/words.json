@@ -15,6 +15,24 @@
    "t": "p",
    "r": [
     {
+     "s": "#sonic-patch-reflection",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "#sonic-patch-making",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
      "s": "I imagine a life like Farah for them. full of love and self hood. 20261217-082642.wav",
      "b": 1
     }
@@ -320,9 +338,9 @@
  ],
  "c": "milk chocolate",
  "made": 1798566395240,
- "edited": 1798575690422,
+ "edited": 1798660352507,
  "pin": false,
- "rev": "my95j0l2a1xx",
+ "rev": "myajxm9nk1v3",
  "files": {
   "55cf0fd4d065db6fe307c797473d5352": "picture.png",
   "268a5f18fa97738445682603d1a40cff": "video.mp4",
