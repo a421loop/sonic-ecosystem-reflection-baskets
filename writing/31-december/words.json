@@ -14,7 +14,9 @@
   {
    "t": "img",
    "a": "d3d4e7d38555f36759f28879aba27e91",
-   "ad": 1798739868544
+   "ad": 1798739868544,
+   "w": 344,
+   "q": 1.975
   },
   {
    "t": "p",
@@ -27,9 +29,9 @@
  ],
  "c": "things are nice",
  "made": 1798739792526,
- "edited": 1798739877746,
+ "edited": 1798739904315,
  "pin": false,
- "rev": "mybva4c28rd4",
+ "rev": "mybvaou3vma7",
  "files": {
   "d3d4e7d38555f36759f28879aba27e91": "picture.png"
  }
